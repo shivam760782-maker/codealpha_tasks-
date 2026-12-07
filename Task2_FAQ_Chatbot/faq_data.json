@@ -1,0 +1,50 @@
+[
+  {
+    "question": "What is artificial intelligence?",
+    "answer": "Artificial Intelligence (AI) is the field of creating computer systems that perform tasks associated with human intelligence, such as learning, reasoning and language understanding."
+  },
+  {
+    "question": "What is machine learning?",
+    "answer": "Machine Learning is a branch of AI in which systems learn patterns from data to make predictions or decisions without being explicitly programmed for every case."
+  },
+  {
+    "question": "What is Python?",
+    "answer": "Python is a high-level, general-purpose programming language known for readable syntax and a large ecosystem of libraries."
+  },
+  {
+    "question": "What is NLP?",
+    "answer": "Natural Language Processing (NLP) is a field of AI that enables computers to process, analyze and understand human language."
+  },
+  {
+    "question": "What is TF-IDF?",
+    "answer": "TF-IDF means Term Frequency–Inverse Document Frequency. It represents text by weighting terms according to their importance in a document and rarity across the collection."
+  },
+  {
+    "question": "What is cosine similarity?",
+    "answer": "Cosine similarity measures angle-based similarity between vectors. Here it compares a user's question vector with stored FAQ question vectors."
+  },
+  {
+    "question": "How does the chatbot work?",
+    "answer": "The chatbot cleans the user's text, converts it and stored FAQ questions into TF-IDF vectors, calculates cosine similarity, and returns the closest answer if the score passes a threshold."
+  },
+  {
+    "question": "What is a virtual internship?",
+    "answer": "A virtual internship is a remote learning or work experience in which a learner completes assigned activities and projects using online tools."
+  },
+  {
+    "question": "How can I improve programming skills?",
+    "answer": "Practice consistently, build small projects, read documentation, debug your own code and solve problems regularly."
+  },
+  {
+    "question": "What is the difference between AI and ML?",
+    "answer": "AI is the broader goal of building systems that perform intelligent tasks. ML is one approach within AI that learns patterns from data."
+  },
+  {
+    "question": "What is a dataset?",
+    "answer": "A dataset is an organized collection of related data used for analysis, training, testing or evaluation."
+  },
+  {
+    "question": "What is a Python library?",
+    "answer": "A Python library is a collection of reusable code that provides functions and tools for common programming tasks."
+  }
+]
